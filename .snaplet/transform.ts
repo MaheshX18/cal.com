@@ -161,6 +161,7 @@ export default defineConfig({
       }),
       Schedule: ({ row }) => ({
         name: c.fullName(row.name),
+         // TODO: Ensure that changing the booker timezone triggers a refresh of availability slots in the UI.
         timeZone: c.timezone(row.timeZone),
       }),
       Session({ row }) {
